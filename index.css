@@ -1,0 +1,12 @@
+body {
+    background-color: green;
+}
+
+#card {
+    background-color: aqua;
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 70px;
+}
+
